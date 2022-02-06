@@ -9,4 +9,4 @@ Evi also comes with its own standard library (currently under development), the 
 Not unlike most reference manuals this one is not complete and might leave some questions unanswered. Please feel free to [contact me](mailto:sjoerd@marsenaar.com). Do however mind that the Evi language, including its documentation, are still in development. Some example files can be found in the `test` directory the [Evi github repository](https://github.com/SjVer/Evi-Lang).
 
 <br><hr>
-Next: [2 – Hello Wolrd](Hello-World.md)
+Next: [2 – Hello World](https://github.com/SjVer/Evi-Lang/wiki/Hello-World)
