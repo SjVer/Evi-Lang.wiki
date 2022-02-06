@@ -1,4 +1,4 @@
 git:
 	git add --all
 	git commit -m upload
-	git push origin main
+	git push origin master
