@@ -85,4 +85,4 @@ you'll need in order to program in Evi productively can be found here.
 
 [8 – The Complete Syntax](https://github.com/SjVer/Evi-Lang/wiki/The-Complete-Syntax)<br>
 
-[x – Miscellaneous Information](https://github.com/SjVer/Evi-Lang/wiki/Miscellaneous-Information)<br>
+[9 – Miscellaneous Information](https://github.com/SjVer/Evi-Lang/wiki/Miscellaneous-Information)<br>
