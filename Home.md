@@ -77,11 +77,13 @@ you'll need in order to program in Evi productively can be found here.
 
 &emsp;&emsp;[6.5 – Miscellaneous Directives](wiki/The-Preprocessor)<br>
 
-[7 – Compilation And Execution](wiki/Compilation-And-Execution)<br>
+[7 – The Compiler](wiki/The-Compiler)<br>
 
-&emsp;&emsp;[7.1 – Compilation](wiki/Compilation-And-Execution)<br>
+&emsp;&emsp;[7.1 – Installation](wiki/The-Compiler)<br>
 
-&emsp;&emsp;[7.2 – Execution](wiki/Compilation-And-Execution)<br>
+&emsp;&emsp;[7.2 – Compilation](wiki/The-Compiler)<br>
+
+&emsp;&emsp;[7.3 – Execution](wiki/The-Compiler)<br>
 
 [8 – The Complete Syntax](wiki/The-Complete-Syntax)<br>
 

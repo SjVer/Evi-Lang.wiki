@@ -1,4 +1,4 @@
 # 6 – The Preprocessor
 
 <br><hr>
-Next: [7 – Compilation And Execution](wiki/Compilation-And-Execution)
+Next: [7 – The Compiler](wiki/The-Compiler)
