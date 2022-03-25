@@ -1,4 +1,4 @@
 # 4 – The Language
 
 <br><hr>
-Next: [5 – The Standard Library](wiki/The-Standard-Library)
+Next: [[5 – The Standard Library|The-Standard-Library]]
