@@ -1,4 +1,4 @@
-# Hello World
+# 2 – Hello World
 
 This is the traditional "Hello World!" program implemented in Evi:
 
@@ -38,4 +38,4 @@ C:\Some\Directory> _
 on Windows (not yet officially supported).
 
 <br><hr>
-Next: [3 – W.I.P](???)
+Next: [3 – Basic Concepts](wiki/Basic-Concepts)
