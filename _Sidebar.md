@@ -8,7 +8,7 @@
 
 [[3 – Basic Concepts|Basic-Concepts]]<br>
 
-&emsp;&emsp;[[3.1 – Values And Types|Basic-Concepts#31--Values-And-Types]]<br>
+&emsp;&emsp;[[3.1 – Types And Values|Basic-Concepts#31--Types-And-Values]]<br>
 
 &emsp;&emsp;[[3.2 – Arrays And Pointers|Basic-Concepts#32--Arrays-And-Pointers]]<br>
 
