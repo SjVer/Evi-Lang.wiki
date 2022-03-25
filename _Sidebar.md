@@ -1,5 +1,7 @@
 ## Contents
 
+[[Home|Home]]<br>
+
 [[1 – Introduction|Introduction]]<br>
 
 [[2 – Hello World|Hello-World]]<br>
