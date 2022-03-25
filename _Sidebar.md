@@ -84,6 +84,6 @@
 
 [[9 – Miscellaneous Information|Miscellaneous-Information]]<br>
 
-&emsp;&emsp;[[9.1 – Credits|Miscellaneous-Information#9.1--Credits]]<br>
+&emsp;&emsp;[[9.1 – Credits|Miscellaneous-Information#91--Credits]]<br>
 
-&emsp;&emsp;[[9.2 – License|Miscellaneous-Information#9.2--License]]<br>
+&emsp;&emsp;[[9.2 – License|Miscellaneous-Information#92--License]]<br>
