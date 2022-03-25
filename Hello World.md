@@ -2,10 +2,6 @@
 
 This is the traditional "Hello World!" program implemented in Evi:
 
-```lang:test/hello_world.evi
-
-```
-
 ```evi
 #apply "std/io"
 
