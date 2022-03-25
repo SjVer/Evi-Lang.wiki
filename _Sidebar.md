@@ -34,53 +34,53 @@
 
 &emsp;&emsp;&emsp;&emsp;[[4.4.1 – Arithmetic Operators|The-Language#441--Arithmetic-Operators]]<br>
 
-&emsp;&emsp;&emsp;&emsp;[[4.4.2 – Bitwise Operators|The-Language#2--Bitwise-Operators]]<br>
+&emsp;&emsp;&emsp;&emsp;[[4.4.2 – Bitwise Operators|The-Language#442--Bitwise-Operators]]<br>
 
-&emsp;&emsp;&emsp;&emsp;[[3 – Relational Operators|The-Language#3--Relational-Operators]]<br>
+&emsp;&emsp;&emsp;&emsp;[[4.4.3 – Relational Operators|The-Language#443--Relational-Operators]]<br>
 
-&emsp;&emsp;&emsp;&emsp;[[5 – Logical Operators|The-Language#5--Logical-Operators]]<br>
+&emsp;&emsp;&emsp;&emsp;[[4.4.5 – Logical Operators|The-Language#445--Logical-Operators]]<br>
 
-&emsp;&emsp;&emsp;&emsp;[[6 – The SizeOf Operator|The-Language#6--The SizeOf-Operator]]<br>
+&emsp;&emsp;&emsp;&emsp;[[4.4.6 – The SizeOf Operator|The-Language#446--The SizeOf-Operator]]<br>
 
-&emsp;&emsp;&emsp;&emsp;[[7 – The Casting Operator|The-Language#7--The Casting-Operator]]<br>
+&emsp;&emsp;&emsp;&emsp;[[4.4.7 – The Casting Operator|The-Language#447--The Casting-Operator]]<br>
 
-&emsp;&emsp;&emsp;&emsp;[[8 – Function Calls|The-Language#8--Function-Calls]]<br>
+&emsp;&emsp;&emsp;&emsp;[[4.4.8 – Function Calls|The-Language#448--Function-Calls]]<br>
 
-&emsp;&emsp;&emsp;&emsp;[[9 – Precedence|The-Language#9--Precedence]]<br>
+&emsp;&emsp;&emsp;&emsp;[[4.4.9 – Precedence|The-Language#449--Precedence]]<br>
 
-&emsp;&emsp;[[5 – Visibility Rules|The-Language#5--Visibility Rules]]<br>
+&emsp;&emsp;[[4.5 – Visibility Rules|The-Language#45--Visibility Rules]]<br>
 
 [[5 – The Standard Library|The-Standard-Library]]<br>
 
-&emsp;&emsp;[[1 – The Std Library|The-Standard-Library#1--The-Std-Library]]<br>
+&emsp;&emsp;[[5.1 – The Std Library|The-Standard-Library#51--The-Std-Library]]<br>
 
-&emsp;&emsp;&emsp;&emsp;[[1 – Input And Output|The-Standard-Library#1--Input-And-Output]]<br>
+&emsp;&emsp;&emsp;&emsp;[[5.1.1 – Input And Output|The-Standard-Library#511--Input-And-Output]]<br>
 
-&emsp;&emsp;&emsp;&emsp;[[2 – Mathematics|The-Standard-Library#2--Mathematics]]<br>
+&emsp;&emsp;&emsp;&emsp;[[5.1.2 – Mathematics|The-Standard-Library#512--Mathematics]]<br>
 
-&emsp;&emsp;&emsp;&emsp;[[3 – Memory Management|The-Standard-Library#3--Memory-Management]]<br>
+&emsp;&emsp;&emsp;&emsp;[[5.1.3 – Memory Management|The-Standard-Library#513--Memory-Management]]<br>
 
 [[6 – The Preprocessor|The-Preprocessor]]<br>
 
-&emsp;&emsp;[[1 – Including Files|The-Preprocessor#1--Including-Files]]<br>
+&emsp;&emsp;[[6.1 – Including Files|The-Preprocessor#61--Including-Files]]<br>
 
-&emsp;&emsp;[[2 – Setting Flags|The-Preprocessor#2--Setting-Flags]]<br>
+&emsp;&emsp;[[6.2 – Setting Flags|The-Preprocessor#62--Setting-Flags]]<br>
 
-&emsp;&emsp;[[3 – Conditional Directives|The-Preprocessor#3--Conditional-Directives]]<br>
+&emsp;&emsp;[[6.3 – Conditional Directives|The-Preprocessor#63--Conditional-Directives]]<br>
 
-&emsp;&emsp;[[4 – Macros|The-Preprocessor#4--Macros]]<br>
+&emsp;&emsp;[[6.4 – Macros|The-Preprocessor#64--Macros]]<br>
 
-&emsp;&emsp;[[5 – Pragma Directives|The-Preprocessor#5--Pragma-Directives]]<br>
+&emsp;&emsp;[[6.5 – Pragma Directives|The-Preprocessor#65--Pragma-Directives]]<br>
 
-&emsp;&emsp;[[5 – Miscellaneous Directives|The-Preprocessor#5--Miscellaneous-Directives]]<br>
+&emsp;&emsp;[[6.6 – Miscellaneous Directives|The-Preprocessor#66--Miscellaneous-Directives]]<br>
 
 [[7 – The Compiler|The-Compiler]]<br>
 
-&emsp;&emsp;[[1 – Installation|The-Compiler#1--Installation]]<br>
+&emsp;&emsp;[[7.1 – Installation|The-Compiler#71--Installation]]<br>
 
-&emsp;&emsp;[[2 – Compilation|The-Compiler#2--Compilation]]<br>
+&emsp;&emsp;[[7.2 – Compilation|The-Compiler#72--Compilation]]<br>
 
-&emsp;&emsp;[[3 – Execution|The-Compiler#3--Execution]]<br>
+&emsp;&emsp;[[7.3 – Execution|The-Compiler#73--Execution]]<br>
 
 [[8 – The Complete Syntax|The-Complete-Syntax]]<br>
 
