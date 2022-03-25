@@ -88,3 +88,7 @@ you'll need in order to program in Evi productively can be found here.
 [8 – The Complete Syntax](wiki/The-Complete-Syntax)<br>
 
 [9 – Miscellaneous Information](wiki/Miscellaneous-Information)<br>
+
+&emsp;&emsp;[9.1 – Credits](wiki/Miscellaneous-Information)<br>
+
+&emsp;&emsp;[9.2 – License](wiki/Miscellaneous-Information)<br>
