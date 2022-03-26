@@ -6,7 +6,7 @@ The official Evi implementation is written in C++ and uses the LLVM project as b
 
 Evi also comes with its own standard library (currently under development), the documentation for which can be found [[here|The-Standard-Library]].
 
-Not unlike most reference manuals this one is not complete and might leave some questions unanswered. Please feel free to [contact me](mailto:sjoerd@marsenaar.com). Do however mind that the Evi language, including its documentation, are still in development. Some example files can be found in the `test` directory the [Evi github repository](https://github.com/SjVer/Evi-Lang).
+Not unlike most reference manuals this one is not complete and might leave some questions unanswered. Please feel free to [contact me](mailto:sjoerd@marsenaar.com). Do however mind that the Evi language, including its documentation, are still in development. Some example files can be found in the `test/` directory the [Evi github repository](https://github.com/SjVer/Evi-Lang).
 
 <br><hr>
 Next: [[2 – Hello World|Hello-World]]
