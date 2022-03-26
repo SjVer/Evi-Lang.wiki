@@ -4,13 +4,72 @@
 
 ### 9.1.1 – Naming Conventions
 
+In general, snake_case should be used for all identifiers and file names. Some exceptions are macros and flags, which should use UPPER_CASE_SNAKE_CASE. Files that are used as headers should have the `.hevi` extension, while files that mostly contain implementations should have the `.evi` extension. <br>
+
+Some correct examples are as follows:
+
+```evi
+\ my_implementation_file.evi
+
+#apply "my_header" \ .hevi
+#flag MY_FLAG
+#macro MY_MACRO 123
+@is_even bln (i32);
+%my_byte ui8;
+```
+
 ### 9.1.2 – Commenting Conventions
 
-By convention documentation of variables and functions should consist of line-comments and should be placed directly above the declaration of said variable or function. These comments are denoted with `\?`. Documentation of function parameters should be denoted by `\? @param <PARAMETER INDEX>` and documentation of a function's return value should be denoted by `\? @ret`. These documentational comments have no effect on the code itself.
+By convention documentation of variables and functions should consist of line-comments and should be placed directly above the declaration of said variable or function. These comments are denoted with `\?`. Documentation of function parameters should be denoted by `\? @param <PARAMETER INDEX>` and documentation of a function's return value should be denoted by `\? @ret`. The main documentation should be punctuationally correct while the documentation of parameters and return values should not start with a capital letter, nor end with a period. <br><br>
+A correct example of function documentation is the following:
+
+```evi
+\? Multiplies two integers and returns the result.
+\? @param 0 the first integer
+\? @param 1 the second integer
+\? @ret the result of the multiplication, or -1 if an error occurred
+@multiply i32 (i32 i32);
+```
+
+These documentational comments have no effect on the code itself.
 
 ### 9.1.3 – Miscellaneous Conventions
 
+Code inside a block, if- or loop statement or function should be indented. When such code consists of only one statement, it should not be surrounded by a block, and when the statement is relatively short it should not be on a new line. <br>
+
+Code blocks should always start on a new line, unless the code inside is short enough to be put on one line. In such cases, the code block follows the same rules as other statements as mentioned above. <br>
+
+For intendation, tabs are preferred over whitespaces, and should have a length of 4 characters. <br>
+
+For some examples of this see the following snippet:
+
+```evi
+@absolute i32 (i32) ~ $0 < 0 ? -$0 : $0;
+
+@long_absolute i32 (i32)
+	??($0 > 0) ~ 1 * $0; :: ??($0 == 0) ~ 1 * $0 :: -1 * $0;
+
+@three_absolutes i32* (i32 i32 i32)
+{
+	=0 absolute($0);
+	=1 absolute($1);
+	=2 absolute($2);
+	~ {$0, $1, $3};
+}
+
+@echo i32 (i32) { print("%d\n", $0); ~ $0; }
+```
+
+<br>
+<br>
+
+Code that goes against any of the above conventions is considered dirty code, but will not be treated any differently by the compiler as long as it is correct.
+
 ## 9.2 – Credits
+
+Heavy inspiration for AST parser and scanner design: **Robert Nystrom** <br><br>
+Contents and structure of documentation: **Lua Reference Manual** <br><br>
+Standard library contents and implementations: **GNU Project (glibc)** <br>
 
 ## 9.3 – License
 
