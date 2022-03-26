@@ -1,0 +1,57 @@
+# 8 – The Complete Syntax
+
+This is the complete syntax of Evi represented in BNF:
+
+```bnf
+program			: (func_decl | var_decl)*
+
+
+declaration		: var_decl
+			| statement
+
+func_decl		: "@" IDENT TYPE "(" TYPE* "..."? ")" (statement | ";")
+var_decl		: "%" IDENT ("," IDENT)* TYPE (expression ("," expression)*)? ";"
+
+
+statement		: assignment
+			| if_stmt
+			| loop
+			| return
+			| block
+			| expression ";"
+
+assignment		: "=" IDENT ("[" expression "]")* expression ";"
+if_stmt			: "??" "(" expression ")" statement ("::" statement)?
+loop			: "!!" "(" declaration? expression ";" declaration? ")" statement
+return 			: "~" expression? ";"
+block			: "{" declaration* "}"
+
+
+expression		: ternary
+
+ternary			: logical_or ("?" expression ":" ternary)?
+logical_or		: logical_xor ("||" logical_xor)*
+logical_or		: logical_and ("^^" logical_and)*
+logical_and		: bitwise_or ("&&" bitwise_or)*
+bitwise_or		: bitwise_xor ("|" bitwise_xor)*
+bitwise_xor		: bitwise_and ("^" bitwise_and)*
+bitwise_and		: equality ("&" equality)*
+equality		: comparison (("!=" | "==") comparison)*
+comparison		: bitwise_shift ((">" | ">=" | "<" | "<=") bitwise_shift)*
+bitwise_shift		: term (("<<" | ">>") term)*
+term			: factor (("-" | "+") factor)*
+factor			: cast (("/" | "*") cast)*
+cast			: unary ("->" TYPE)*
+unary			: ("*" | "&" | "!" | "-" | "++" | "--") unary | subscript
+subscript		: primary ("[" expression "]")*
+primary			: NUMBER | CHAR | STRING | "(" expression ")"
+			| array | size_of | reference | call
+
+array			: "{" (expression ("," expression)*)? "}"
+size_of			: "?" ( "(" TYPE ")" | TYPE )
+reference		: "$" (IDENT | INTEGER)
+call			: IDENT "(" (expression ("," expression)*)? ")"
+```
+
+<br><hr>
+Next: [[9 – Miscellaneous Information|Miscellaneous-Information]
