@@ -28,8 +28,6 @@ Evi is statically typed. This means, that variables, functions and parameters ha
 
 These types can be put in three different categories: **integer**, **floating-point**, and **void** types. The compiler will not have nor make trouble when any two types of the same category are used interchangeably, meaning that -for example- assigning a value of type `ui32` to a variable of type `i8` will not be a problem. (Though in this particular example 4 bits of data will be lost!) Doing the same with two types of two different categories might result in a warning, or an error when a cast is impossible.
 
-<br><br>
-
 ## 3.2 – Arrays And Pointers
 
 Both arrays and pointers are a feature of Evi, but perhaps not in a way similar to C-like languages. Arrays are the same as pointers. When assigning a normal address to a pointer that address will be stored in the pointer just like in e.g. C. But when assigning an array to a pointer, the array will be allocated in memory and the pointer will be set to the address of the base element. It might help to think of it the same way as strings in C, where after assigning a string literal -which is just an array of characters- to a pointer, that pointer then points to the first character of aforementioned string. <br>
