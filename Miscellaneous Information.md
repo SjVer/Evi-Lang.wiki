@@ -25,6 +25,7 @@ A correct example of function documentation is the following:
 
 ```evi
 \? Multiplies two integers and returns the result.
+\? Returns a negative number if the multiplication failed.
 \? @param 0 the first integer
 \? @param 1 the second integer
 \? @ret the result of the multiplication, or -1 if an error occurred
