@@ -20,7 +20,7 @@ Some correct examples are as follows:
 
 ### 9.1.2 – Commenting Conventions
 
-By convention documentation of variables and functions should consist of line-comments and should be placed directly above the declaration of said variable or function. These comments are denoted with `\?`. Documentation of function parameters should be denoted by `\? @param <PARAMETER INDEX>` and documentation of a function's return value should be denoted by `\? @ret`. The main documentation should be punctuationally correct while the documentation of parameters and return values should not start with a capital letter, nor end with a period. <br><br>
+By convention documentation of variables and functions should consist of line-comments and should be placed directly above the declaration of said variable or function. These comments are denoted with `\?`. Documentation of function parameters should be denoted by `\? @param <PARAMETER INDEX>` and documentation of a function's return value should be denoted by `\? @return`. The main documentation should be punctuationally correct while the documentation of parameters and return values should not start with a capital letter, nor end with a period. <br><br>
 A correct example of function documentation is the following:
 
 ```evi
@@ -28,7 +28,7 @@ A correct example of function documentation is the following:
 \? Returns a negative number if the multiplication failed.
 \? @param 0 the first integer
 \? @param 1 the second integer
-\? @ret the result of the multiplication, or -1 if an error occurred
+\? @return the result of the multiplication, or -1 if an error occurred
 @multiply i32 (i32 i32);
 ```
 
