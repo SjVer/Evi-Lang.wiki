@@ -18,6 +18,8 @@ Some correct examples are as follows:
 %my_byte ui8;
 ```
 
+<br><br>
+
 ### 9.1.2 – Commenting Conventions
 
 By convention documentation of variables and functions should consist of line-comments and should be placed directly above the declaration of said variable or function. These comments are denoted with `\?`. Documentation of function parameters should be denoted by `\? @param <PARAMETER INDEX>` and documentation of a function's return value should be denoted by `\? @ret`. The main documentation should be punctuationally correct while the documentation of parameters and return values should not start with a capital letter, nor end with a period. <br><br>
@@ -32,6 +34,8 @@ A correct example of function documentation is the following:
 ```
 
 These documentational comments have no effect on the code itself.
+
+<br><br>
 
 ### 9.1.3 – Miscellaneous Conventions
 
@@ -65,11 +69,15 @@ For some examples of this see the following snippet:
 
 Code that goes against any of the above conventions is considered dirty code, but will not be treated any differently by the compiler as long as it is correct.
 
+<br><br>
+
 ## 9.2 – Credits
 
 Heavy inspiration for AST parser and scanner design: **Robert Nystrom** <br><br>
 Contents and structure of documentation: **Lua Reference Manual** <br><br>
 Standard library contents and implementations: **GNU Project (glibc)** <br>
+
+<br><br>
 
 ## 9.3 – License
 
