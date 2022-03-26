@@ -26,7 +26,7 @@ Evi is statically typed. This means, that variables, functions and parameters ha
 | **chr** | Integer | An unsigned 8-bit character
 | **nll** | Void | The null/void type
 
-These types can be put in three different categories: **integer**, **floating-point**, and **void** types. The compiler will not have nor make trouble when any two types of the same category are used interchangeably, meaning that -for example- assigning a value of type **ui32** to a variable of type **i8** will not be a problem. (Though in this particular example 4 bits of data will be lost!) Doing the same with two types of two different categories might result in a warning, or an error when a cast is impossible.
+These types can be put in three different categories: **integer**, **floating-point**, and **void** types. The compiler will not have nor make trouble when any two types of the same category are used interchangeably, meaning that -for example- assigning a value of type `ui32` to a variable of type `i8` will not be a problem. (Though in this particular example 4 bits of data will be lost!) Doing the same with two types of two different categories might result in a warning, or an error when a cast is impossible.
 
 ## 3.2 – Arrays And Pointers
 
