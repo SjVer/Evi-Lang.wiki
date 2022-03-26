@@ -86,6 +86,14 @@
 
 [[9 – Miscellaneous Information|Miscellaneous-Information]]<br>
 
-&emsp;&emsp;[[1 – Credits|Miscellaneous-Information#91--Credits#1--Credits]]<br>
+&emsp;&emsp;[[9.1 – Conventions|Miscellaneous-Information#91--Conventions]]<br>
 
-&emsp;&emsp;[[2 – License|Miscellaneous-Information#92--License#2--License]]<br>
+&emsp;&emsp;&emsp;&emsp;[[9.1.1 – Naming Conventions|Miscellaneous-Information#911--Naming-Conventions]]<br>
+
+&emsp;&emsp;&emsp;&emsp;[[9.1.2 – Commenting Conventions|Miscellaneous-Information#912--Commenting-Conventions]]<br>
+
+&emsp;&emsp;&emsp;&emsp;[[9.1.3 – Miscellaneous Conventions|Miscellaneous-Information#913--Miscellaneous-Conventions]]<br>
+
+&emsp;&emsp;[[9.2 – Credits|Miscellaneous-Information#92--Credits]]<br>
+
+&emsp;&emsp;[[9.3 – License|Miscellaneous-Information#93--License]]<br>

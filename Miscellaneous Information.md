@@ -1,8 +1,18 @@
 # 9 – Miscellaneous Information
 
-## 9.1 – Credits
+## 9.1 – Conventions
 
-## 9.2 – License
+### 9.1.1 – Naming Conventions
+
+### 9.1.2 – Commenting Conventions
+
+By convention documentation of variables and functions should consist of line-comments and should be placed directly above the declaration of said variable or function. These comments are denoted with `\?`. Documentation of function parameters should be denoted by `\? @param <PARAMETER INDEX>` and documentation of a function's return value should be denoted by `\? @ret`. These documentational comments have no effect on the code itself.
+
+### 9.1.3 – Miscellaneous Conventions
+
+## 9.2 – Credits
+
+## 9.3 – License
 
 MIT License
 
