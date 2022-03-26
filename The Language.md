@@ -7,9 +7,11 @@ Evi is free-from, meaning that spaces and comments are ignored, except in string
 Identifiers consist of a series of alphanumeric characters or underscores, not starting with a digit. Evi has no alphanumerical keywords, so no identifiers are reserved by the compiler. Next to that, Evi is case-sensitive. meaning that `mystring` and `myString` are two different identifiers. <br>
 
 The following characters are reserved for keysymbols, operators and other tokens: <br>
-    &emsp;&emsp;\(&emsp;&emsp; \)&emsp;&emsp;\{&emsp;&emsp;\}&emsp;&emsp;\[&emsp;&emsp;\] <br>
-    &emsp;&emsp;\+&emsp;&emsp;\-&emsp;&emsp;\*&emsp;&emsp;\/&emsp;&emsp;\!&emsp;&emsp;\, <br>
-    &emsp;&emsp;\@&emsp;&emsp;\%&emsp;&emsp;\=&emsp;&emsp;\~&emsp;&emsp;\;&emsp;&emsp;\$ <br>
+<pre>
+&emsp;&emsp;(&emsp;&emsp;)&emsp;&emsp;{&emsp;&emsp;}&emsp;&emsp;[&emsp;&emsp;] <br>
+&emsp;&emsp;+&emsp;&emsp;-&emsp;&emsp;*&emsp;&emsp;/&emsp;&emsp;!&emsp;&emsp;, <br>
+&emsp;&emsp;@&emsp;&emsp;%&emsp;&emsp;=&emsp;&emsp;~&emsp;&emsp;;&emsp;&emsp;$
+</pre>
 
 ## 4.2 – Variables And Parameters
 
