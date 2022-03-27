@@ -82,7 +82,7 @@ putchar($mystring[2]); \ prints '!'
 putchar({'e', 'v', 'i'}[1]); \ prints 'v'
 ```
 
-For more on visibility of variables see [§4.1](The-Language#45--Visibility-Rules).
+For more on visibility of variables see [§4.5](The-Language#45--Visibility-Rules).
 
 ## 4.3 – Statements
 

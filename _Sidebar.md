@@ -40,15 +40,15 @@
 
 &emsp;&emsp;&emsp;&emsp;[4.4.5 – Logical Operators](The-Language#445--Logical-Operators)<br>
 
-&emsp;&emsp;&emsp;&emsp;[4.4.6 – The SizeOf Operator](The-Language#446--The SizeOf-Operator)<br>
+&emsp;&emsp;&emsp;&emsp;[4.4.6 – The SizeOf Operator](The-Language#446--The-SizeOf-Operator)<br>
 
-&emsp;&emsp;&emsp;&emsp;[4.4.7 – The Casting Operator](The-Language#447--The Casting-Operator)<br>
+&emsp;&emsp;&emsp;&emsp;[4.4.7 – The Casting Operator](The-Language#447--The-Casting-Operator)<br>
 
 &emsp;&emsp;&emsp;&emsp;[4.4.8 – Function Calls](The-Language#448--Function-Calls)<br>
 
 &emsp;&emsp;&emsp;&emsp;[4.4.9 – Precedence](The-Language#449--Precedence)<br>
 
-&emsp;&emsp;[4.5 – Visibility Rules](The-Language#45--Visibility Rules)<br>
+&emsp;&emsp;[4.5 – Visibility Rules](The-Language#45--Visibility-Rules)<br>
 
 [5 – The Standard Library](The-Standard-Library)<br>
 
