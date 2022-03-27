@@ -4,7 +4,7 @@
 
 Evi is free-from, meaning that spaces and comments are ignored, except in strings, in characters and as delimiters between tokens. Spaces are recognized as whitespaces, carriage returns and tabs. Only ASCII characters are accepted. <br>
 
-Identifiers consist of a series of alphanumeric characters or underscores, not starting with a digit. Evi has no alphanumerical keywords, so no identifiers are reserved by the compiler. Next to that, Evi is case-sensitive. meaning that `mystring` and `myString` are two different identifiers. <br>
+Identifiers consist of a series of alphanumeric characters or underscores, not starting with a digit. Evi has no alphanumerical keywords, so the only identifiers reserved by the compiler are the built-in data types. Next to that, Evi is case-sensitive. meaning that `mystring` and `myString` are two different identifiers. <br>
 
 The following characters are reserved for keysymbols, operators and other tokens: <br>
 <pre style="background: none">
@@ -47,6 +47,42 @@ An integer constant can be written as decimal, hexadecimal, binary or octal. Flo
 Comments can be either single-line or blocks. Single-line comments are denoted by a backslash `\` and include the rest of the line, while block comments are denoted by `\:` and go on until the end of the file, or until `:\`.
 
 ## 4.2 – Variables And Parameters
+
+Not unlike other languages, Evi has variables. These are named storage areas that can be manipulated. Each variable has its own type and can be assigned to or referenced anywhere in the same scope after its declaration. The name of a variable must be an identifier that is not also a type (see [[§4.1|The-Language#41--Lexical-Conventions]]). <br>
+
+Variables can de declared with- or without an intital value (initializer):
+
+```evi
+%myvar i32 1;
+%zero flt;
+```
+
+Uninitialized variables will contain a different zero-like value depending on their type. <br>
+
+Declaration of multiple variables of the same type in one line is also possible:
+
+```evi
+%a, b, c chr 'a', 'b', 'c';
+```
+
+Variables can be dereferenced using `$` and assigned to using `=`.
+Square brackets can be used to assign to- or dereference a pointer (or array literal):
+
+```evi
+%myint i64;
+=myint 5;
+printf("%d\n", $myint); \ prints '5'
+
+%mystring chr* "abc";
+putchar($mystring[1]); \ prints 'b'
+
+=mystring[2] '!';
+putchar($mystring[2]); \ prints '!'
+
+putchar({'e', 'v', 'i'}[1]); \ prints 'v'
+```
+
+For more on visibility of variables see [[§4.1|The-Language#45--Visibility-Rules]].
 
 ## 4.3 – Statements
 
