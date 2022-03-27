@@ -48,7 +48,7 @@ Comments can be either single-line or blocks. Single-line comments are denoted b
 
 ## 4.2 – Variables And Parameters
 
-Not unlike other languages, Evi has variables. These are named storage areas that can be manipulated. Each variable has its own type and can be assigned to or referenced anywhere in the same scope after its declaration. The name of a variable must be an identifier that is not also a type (see [[§4.1|The-Language#41--Lexical-Conventions]]). <br>
+Not unlike other languages, Evi has variables. These are named storage areas that can be manipulated. Each variable has its own type and can be assigned to or referenced anywhere in the same scope after its declaration. The name of a variable must be an identifier that is not also a type (see [§4.1](The-Language#41--Lexical-Conventions)). <br>
 
 Variables can de declared with- or without an intital value (initializer):
 
@@ -82,7 +82,7 @@ putchar($mystring[2]); \ prints '!'
 putchar({'e', 'v', 'i'}[1]); \ prints 'v'
 ```
 
-For more on visibility of variables see [[§4.1|The-Language#45--Visibility-Rules]].
+For more on visibility of variables see [§4.1](The-Language#45--Visibility-Rules).
 
 ## 4.3 – Statements
 
@@ -117,4 +117,4 @@ For more on visibility of variables see [[§4.1|The-Language#45--Visibility-Rule
 ## 4.5 – Visibility Rules
 
 <br><hr>
-Next: [[5 – The Standard Library|The-Standard-Library]]
+Next: [5 – The Standard Library](The-Standard-Library)

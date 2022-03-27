@@ -35,4 +35,4 @@ Both arrays and pointers are a feature of Evi, but perhaps not in a way similar 
 This also means that there are no array types in Evi, but only pointer types. If you want to define a variable that holds an array of -for example- floats, the type of that variable would be a `flt*`. This also means that multiple-dimension arrays work the same as pointer-to-pointers. For an example Evi file with arrays and pointers see `arrays_and_pointers.evi` in the `test/` directory of the [Evi github repository](https://github.com/SjVer/Evi-Lang).
 
 <br><hr>
-Next: [[4 – The Language|The-Language]]
+Next: [4 – The Language](The-Language)

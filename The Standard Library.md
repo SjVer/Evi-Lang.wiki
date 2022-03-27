@@ -9,4 +9,4 @@
 ### 5.1.3 – Memory Management
 
 <br><hr>
-Next: [[6 – The Preprocessor|The-Preprocessor]]
+Next: [6 – The Preprocessor](The-Preprocessor)

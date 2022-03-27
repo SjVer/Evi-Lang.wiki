@@ -13,4 +13,4 @@
 ## 6.6 – Miscellaneous Directives
 
 <br><hr>
-Next: [[7 – The Compiler|The-Compiler]]
+Next: [7 – The Compiler](The-Compiler)

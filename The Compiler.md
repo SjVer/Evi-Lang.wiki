@@ -7,4 +7,4 @@
 ## 7.3 – Execution
 
 <br><hr>
-Next: [[8 – The Complete Syntax|The-Complete-Syntax]]
+Next: [8 – The Complete Syntax](The-Complete-Syntax)
