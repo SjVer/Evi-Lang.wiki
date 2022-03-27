@@ -54,4 +54,5 @@ call			: IDENT "(" (expression ("," expression)*)? ")"
 ```
 
 <br><hr>
-Next: [[9 – Miscellaneous Information|Miscellaneous-Information]
+Next: [9 – Miscellaneous Information](wiki/Miscellaneous-Information)
+<!-- Next: [[9 – Miscellaneous Information|Miscellaneous-Information] -->
