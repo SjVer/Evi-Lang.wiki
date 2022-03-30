@@ -10,7 +10,9 @@
 
 &emsp;&emsp;[3.1 – Types And Values](Basic-Concepts#31--Types-And-Values)<br>
 
-&emsp;&emsp;[3.2 – Arrays And Pointers](Basic-Concepts#32--Arrays-And-Pointers)<br>
+&emsp;&emsp;[3.2 – Type Modifiers](Basic-Concepts#32--Type-Modifiers)<br>
+
+&emsp;&emsp;[3.3 – Arrays And Pointers](Basic-Concepts#33--Arrays-And-Pointers)<br>
 
 [4 – The Language](The-Language)<br>
 

@@ -35,8 +35,8 @@ The basic types can be modified using type modifiers. Evi has two of these modif
 Some examples of correctly modified types are the following:
 
 <pre style="background: none">
-&emsp;&emsp;!i32&emsp;(constant i32) <br>
-&emsp;&emsp;flt*&emsp;(float pointer) <br>
+&emsp;&emsp;!i32 &emsp;(constant i32) <br>
+&emsp;&emsp;flt* &emsp;(float pointer) <br>
 &emsp;&emsp;nll**&emsp;(pointer to null pointer) <br>
 &emsp;&emsp;!chr*&emsp;(constant char pointer)
 </pre>
