@@ -61,6 +61,9 @@ For some examples of this see the following snippet:
 @echo i32 (i32) { print("%d\n", $0); ~ $0; }
 ```
 
+Lastly, type modifiers should not be separated from the basic data type they modify. So e.g. `! i32` and `chr *` are "incorrect", where e.g. `!bln` and `flt*` are "correct".
+This is because the modifiers "modify" the data type, and not the variable that stores the data. (For example, a character pointer is a pointer to the `chr` type, not to whatever the variable is named.)
+
 <br>
 <br>
 
