@@ -1,6 +1,6 @@
 # 9 – Miscellaneous Information
 
-## 9.1 – Conventions
+## 9.1 – Coding Conventions
 
 ### 9.1.1 – Naming Conventions
 
