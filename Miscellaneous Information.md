@@ -61,6 +61,19 @@ For some examples of this see the following snippet:
 @echo i32 (i32) { print("%d\n", $0); ~ $0; }
 ```
 
+Files that are part of a library and that are used as headers and have the `.hevi` extension should be include-guarded. This can be done using `#info apply_once`. Said headers should also set a flag signalling that that header has been included using the format `<LIBRARY-NAME>_<HEADER-BASE-NAME>_H` (for example `MYLIB_MATHFUNCS_H`). The last two conventions can also be combined like in the following snippet:
+
+```evi
+#ifnset MYLIB_MYHEADER_H 
+#flag MYLIB_MYHEADER_H 
+
+\ code here
+\ ...
+\ ...
+
+#endif 
+``` 
+
 Lastly, type modifiers should not be separated from the basic data type they modify. So e.g. `! i32` and `chr *` are "incorrect", where e.g. `!bln` and `flt*` are "correct".
 This is because the modifiers "modify" the data type, and not the variable that stores the data. (For example, a character pointer is a pointer to the `chr` type, not to whatever the variable is named.)
 
