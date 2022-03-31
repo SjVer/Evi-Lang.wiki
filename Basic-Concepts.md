@@ -41,7 +41,7 @@ Some examples of correctly modified types are the following:
 &emsp;&emsp;!chr*&emsp;(constant char pointer)
 </pre>
 
-Note: It is bad practice to define pointers to constants.
+Note: It is bad practice to use pointers that point to variables declared as constants.
 
 ## 3.3 – Arrays And Pointers
 
