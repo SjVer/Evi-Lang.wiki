@@ -40,9 +40,9 @@ Code inside a block, if- or loop statement or function should be indented. When 
 
 Code blocks should always start on a new line, unless the code inside is short enough to be put on one line. In such cases, the code block follows the same rules as other statements as mentioned above. <br>
 
-For intendation, tabs are preferred over whitespaces, and should have a length of 4 characters. <br>
+For intendation, tabs are preferred over whitespaces. <br>
 
-For some examples of this see the following snippet:
+An example of code following the above rules is the following snippet:
 
 ```evi
 @absolute i32 (i32) ~ $0 < 0 ? -$0 : $0;
