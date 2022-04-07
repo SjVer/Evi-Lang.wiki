@@ -2,6 +2,8 @@
 
 This is the traditional "Hello World!" program implemented in Evi:
 
+<img src="img/hello_world_minimal.png" alt="hello_world" height=100em></img>
+<!--
 ```evi
 #apply "std/io"
 
@@ -11,6 +13,7 @@ This is the traditional "Hello World!" program implemented in Evi:
 	~ 0;
 }
 ```
+-->
 
 Let's break this down line by line.<br>
 The file starts with a preprocessor directive: `#apply "std/io"`. This lets the compiler know that we'll be using the input/output header from the standard library, which includes functions like `printf`. (More on including files can be found in [§6.1](The-Preprocessor#61--Including-Files)). <br>
