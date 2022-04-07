@@ -2,7 +2,6 @@
 
 This is the traditional "Hello World!" program implemented in Evi:
 
-<!-- <a href="https://github.com/SjVer/Evi-Lang/blob/main/test/hello_world.evi"><img src="img/hello_world.png" alt="hello_world" width=55%></a> -->
 <a href="https://github.com/SjVer/Evi-Lang/wiki/samples/hello_world.evi"><img src="img/hello_world.png" alt="hello_world" width=55%></a>
 
 Let's break this down line by line.<br>
