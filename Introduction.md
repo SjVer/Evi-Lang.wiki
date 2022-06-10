@@ -2,7 +2,7 @@
 
 Evi is a general-purpose, low-level, procedual, compiled programming language with lexical variable scope and static typing. It offers an efficient and quick programming experience with its absence of keywords but otherwise c-like syntax.
 
-The official Evi implementation is written in C++ and uses the LLVM project as backend to compile your code reliably and efficiently to a standalone executable. If specified, the Evi compiler can also generate unlinked object files, LLVM IR or an abstract syntax tree (AST) of your program. The implementation uses any proper c compiler (such as GCC or Clang) configured when built in order to invoke the linker.
+The official Evi implementation is written in C++ and uses the LLVM project as backend to compile your code reliably and efficiently to a standalone executable. If specified, the Evi compiler can also generate unlinked object files, LLVM IR or an abstract syntax tree (AST) of your program. The invokes `ld` to link everything into the final executable.
 
 Evi also comes with its own standard library (currently under development), the documentation for which can be found in [§5](The-Standard-Library).
 
