@@ -56,5 +56,5 @@ type			: ("!")? BASIC_TYPE ("*")*
 ```
 
 <br><hr>
-Next: [9 – Miscellaneous Information](wiki/Miscellaneous-Information)
+Next: [9 – Miscellaneous Information](https://github.com/SjVer/Evi-Lang/wiki/Miscellaneous-Information)
 <!-- Next: [[9 – Miscellaneous Information|Miscellaneous-Information] -->
